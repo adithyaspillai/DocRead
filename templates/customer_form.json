@@ -1,0 +1,77 @@
+{
+  "name": "customer_details_form",
+  "reference": "form_blank.png",
+  "size": [
+    1240,
+    1754
+  ],
+  "fields": [
+    {
+      "name": "full_name",
+      "label": "Full name",
+      "kind": "name",
+      "box": [
+        425,
+        335,
+        1135,
+        422
+      ]
+    },
+    {
+      "name": "account_no",
+      "label": "Account number",
+      "kind": "digits",
+      "box": [
+        425,
+        465,
+        1135,
+        552
+      ]
+    },
+    {
+      "name": "date",
+      "label": "Date (DD/MM/YYYY)",
+      "kind": "date",
+      "box": [
+        425,
+        595,
+        1135,
+        682
+      ]
+    },
+    {
+      "name": "amount",
+      "label": "Amount",
+      "kind": "amount",
+      "box": [
+        425,
+        725,
+        1135,
+        812
+      ]
+    },
+    {
+      "name": "reference",
+      "label": "Reference no.",
+      "kind": "ref",
+      "box": [
+        425,
+        855,
+        1135,
+        942
+      ]
+    },
+    {
+      "name": "signature",
+      "label": "Signature",
+      "kind": "signature",
+      "box": [
+        428,
+        1068,
+        1132,
+        1322
+      ],
+      "sig_key": "account_no"
+    }
+  ]
+}
